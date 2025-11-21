@@ -2,6 +2,8 @@
 
 A modern, aesthetically pleasing To-Do List application built with Vanilla JavaScript and Vite. It features a premium dark theme, glassmorphism effects, and smooth animations.
 
+![App Preview](preview.webp)
+
 ## Features
 
 - **Premium UI**: Dark theme with glassmorphism and gradient accents.
